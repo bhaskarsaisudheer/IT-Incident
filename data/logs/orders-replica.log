@@ -1,0 +1,6 @@
+2026-04-03T02:11:00Z INFO  primary accepting writes
+2026-04-03T02:11:40Z WARN  streaming replica replay delay increased
+2026-04-03T02:12:05Z ERROR canceling statement due to conflict with recovery
+2026-04-03T02:12:06Z ERROR replication lag 184s on streaming replica orders-db-ro
+2026-04-03T02:12:07Z ERROR WAL segment 00000001000000A2 still waiting to apply
+2026-04-03T02:12:30Z INFO  primary connections stable

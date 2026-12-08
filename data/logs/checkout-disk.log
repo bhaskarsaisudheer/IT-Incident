@@ -1,0 +1,6 @@
+2026-04-04T18:02:11Z INFO  kubelet container runtime is docker
+2026-04-04T18:02:44Z INFO  checkout-api process is running pid=4412
+2026-04-04T18:03:02Z ERROR kernel: No space left on device while writing overlay filesystem
+2026-04-04T18:03:02Z ERROR dockerd: mkdir /var/lib/docker/overlay: no space left on device, inode exhaustion
+2026-04-04T18:03:05Z WARN  health file could not be created
+2026-04-04T18:03:12Z INFO  node condition DiskPressure=true

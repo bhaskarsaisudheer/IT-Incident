@@ -1,0 +1,5 @@
+2026-04-09T13:05:00Z INFO  search-api ready
+2026-04-09T13:08:44Z ERROR java.lang.OutOfMemoryError: GC overhead limit exceeded
+2026-04-09T13:08:45Z WARN  container insight CPU throttling for 42s of the last minute
+2026-04-09T13:08:46Z INFO  process still alive pid=2201 restarts=0
+2026-04-09T13:09:10Z WARN  p99 latency 8000ms

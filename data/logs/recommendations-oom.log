@@ -1,0 +1,5 @@
+2026-04-08T11:40:00Z INFO  recommendations-api starting
+2026-04-08T11:41:12Z ERROR Memory cgroup out of memory: Killed process 88
+2026-04-08T11:41:12Z ERROR Last State: Terminated Reason: OOMKilled Exit Code: 137
+2026-04-08T11:41:40Z ERROR Back-off restarting failed container status=CrashLoopBackOff
+2026-04-08T11:42:00Z INFO  cpu usage during kill was under 10 percent

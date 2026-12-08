@@ -1,0 +1,5 @@
+2026-04-07T15:22:01Z INFO  public-gateway request id=aa19 route=checkout
+2026-04-07T15:22:08Z ERROR upstream timed out (110: connection timed out) while reading response header from upstream
+2026-04-07T15:22:09Z ERROR connect() failed (104: connection reset by peer) while connecting to payments-api:8443
+2026-04-07T15:22:09Z ERROR request failed status=504
+2026-04-07T15:22:11Z INFO  catalog upstream status=200

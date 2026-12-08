@@ -1,0 +1,6 @@
+2026-04-10T21:14:00Z INFO  auth-api normal traffic
+2026-04-10T21:16:02Z ERROR auth failure burst 14000 failures in 60s from 900 source addresses
+2026-04-10T21:16:03Z ERROR password spraying detected across 4000 accounts
+2026-04-10T21:16:08Z ERROR impossible travel for account 4412 alongside the spraying sources
+2026-04-10T21:16:20Z INFO  corporate IdP health check passed
+2026-04-10T21:16:28Z WARN  credential stuffing pattern matched a known breach list

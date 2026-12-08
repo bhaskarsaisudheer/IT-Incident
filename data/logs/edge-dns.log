@@ -1,0 +1,5 @@
+2026-04-05T09:00:01Z INFO  coredns serving cluster.local
+2026-04-05T09:01:12Z ERROR NXDOMAIN for inventory.internal.svc
+2026-04-05T09:01:13Z ERROR dial tcp: lookup inventory.internal.svc: Temporary failure in name resolution
+2026-04-05T09:01:14Z ERROR upstream resolver returned SERVFAIL
+2026-04-05T09:01:20Z INFO  cache size 1204

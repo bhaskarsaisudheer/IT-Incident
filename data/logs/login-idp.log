@@ -1,0 +1,5 @@
+2026-04-11T08:00:01Z INFO  auth gateway watching identity provider
+2026-04-11T08:02:17Z ERROR OIDC discovery failed for https://idp.example.com/.well-known/openid-configuration
+2026-04-11T08:02:18Z ERROR token endpoint returned HTTP 503
+2026-04-11T08:02:19Z ERROR TokenExchangeException: invalid_grant
+2026-04-11T08:02:30Z INFO  local account database is reachable

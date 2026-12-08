@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>IT Incident Triage</title>
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <header class="top">
+    <div>
+      <p class="eyebrow">Agentic IT operations</p>
+      <h1>Incident triage</h1>
+    </div>
+    <div class="stats" id="stats">Index loading…</div>
+  </header>
+
+  <main class="layout">
+    <section class="panel">
+      <div class="panel-head">
+        <h2>Ticket</h2>
+        <div id="examples" class="examples"></div>
+      </div>
+      <form id="ticket">
+        <label>Title <input name="title" required maxlength="200"></label>
+        <div class="split">
+          <label>Service <input name="service" required maxlength="80" value="checkout-api"></label>
+          <label>Environment
+            <select name="environment">
+              <option value="production">production</option>
+              <option value="staging">staging</option>
+            </select>
+          </label>
+        </div>
+        <label>Description <textarea name="description" required rows="5"></textarea></label>
+        <label>Logs <textarea name="logs" rows="6" placeholder="Paste unstructured logs"></textarea></label>
+        <div class="split">
+          <label>Engine
+            <select name="engine">
+              <option value="">auto</option>
+              <option value="local">local</option>
+              <option value="langchain">langchain</option>
+              <option value="crewai">crewai</option>
+            </select>
+          </label>
+          <label>Approver <input name="approver" value="oncall.lead" maxlength="80"></label>
+        </div>
+        <label>Approval token <input name="token" type="password" autocomplete="off" placeholder="Only if APPROVAL_TOKEN is set"></label>
+        <div class="actions">
+          <button type="submit">Triage</button>
+          <button type="button" id="run-eval" class="secondary">Run evaluation</button>
+        </div>
+        <p id="form-error" class="error" hidden></p>
+      </form>
+    </section>
+
+    <section class="panel" id="report">
+      <div class="panel-head"><h2>Crew report</h2></div>
+      <p class="empty" id="empty">Run a triage to see classification, log evidence, and the approval gate.</p>
+      <div id="report-body" hidden></div>
+    </section>
+  </main>
+
+  <section class="lower">
+    <div class="panel">
+      <div class="panel-head"><h2>Guardrails</h2></div>
+      <div id="guards"></div>
+    </div>
+    <div class="panel">
+      <div class="panel-head"><h2>Recent incidents</h2></div>
+      <div id="recent"></div>
+    </div>
+  </section>
+  <script src="/static/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+chroma_data/
+data/runtime/
+data/runbooks/pdf/
+data/runbooks/uploads/
+*.pyc
+.env
+.DS_Store
